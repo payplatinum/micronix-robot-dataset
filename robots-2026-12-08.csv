@@ -1,0 +1,182 @@
+dataset_version,published_on,robot_slug,robot,manufacturer,metric,value,value_max,unit,qualifier,source_type,configuration,scope,conditions_en,checked_on,source_url
+2026-12-08,2026-12-08,abb-irb-1300,IRB 1300-11/0.9,ABB Robotics,payload,11,,kg,,catalogue,IRB 1300-11/0.9,,,2026-12-03,https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/small-robots/irb-1300
+2026-12-08,2026-12-08,abb-irb-1300,IRB 1300-11/0.9,ABB Robotics,reach,900,,mm,,catalogue,IRB 1300-11/0.9,,,2026-12-03,https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/small-robots/irb-1300
+2026-12-08,2026-12-08,abb-irb-1300,IRB 1300-11/0.9,ABB Robotics,dof,6,,,,catalogue,IRB 1300-11/0.9,,,2026-12-03,https://www.abb.com/global/en/areas/robotics/products/robots/articulated-robots/small-robots/irb-1300
+2026-12-08,2026-12-08,abb-irb-360,IRB 360-1/1130,ABB Robotics,payload,1,,kg,,catalogue,IRB 360-1/1130,,,2026-12-03,https://one.robotics.abb.com/en/robots/p/IRB-360
+2026-12-08,2026-12-08,abb-irb-360,IRB 360-1/1130,ABB Robotics,workspace_diameter,1130,,mm,,catalogue,IRB 360-1/1130,,,2026-12-03,https://one.robotics.abb.com/en/robots/p/IRB-360
+2026-12-08,2026-12-08,abb-irb-4600,IRB 4600-40/2.55,ABB Robotics,payload,40,,kg,,catalogue,IRB 4600-40/2.55,,,2026-12-03,https://www.abb.com/gb/en/areas/robotics/products/robots/articulated-robots/medium-robots/irb-4600
+2026-12-08,2026-12-08,abb-irb-4600,IRB 4600-40/2.55,ABB Robotics,reach,2550,,mm,,catalogue,IRB 4600-40/2.55,,,2026-12-03,https://www.abb.com/gb/en/areas/robotics/products/robots/articulated-robots/medium-robots/irb-4600
+2026-12-08,2026-12-08,abb-irb-4600,IRB 4600-40/2.55,ABB Robotics,dof,6,,,,catalogue,IRB 4600-40/2.55,,,2026-12-03,https://www.abb.com/gb/en/areas/robotics/products/robots/articulated-robots/medium-robots/irb-4600
+2026-12-08,2026-12-08,abb-irb-4600,IRB 4600-40/2.55,ABB Robotics,protection,IP67,,,,catalogue,IRB 4600-40/2.55,,,2026-12-03,https://www.abb.com/gb/en/areas/robotics/products/robots/articulated-robots/medium-robots/irb-4600
+2026-12-08,2026-12-08,agibot-a2,AGIBOT A2 Ultra,AGIBOT,height,1690,,mm,,catalogue,AGIBOT A2 Ultra,,,2026-12-03,https://agibot.com/products/A2_Ultra
+2026-12-08,2026-12-08,agibot-a2,AGIBOT A2 Ultra,AGIBOT,weight,69,,kg,,catalogue,AGIBOT A2 Ultra,,,2026-12-03,https://agibot.com/products/A2_Ultra
+2026-12-08,2026-12-08,agibot-a2,AGIBOT A2 Ultra,AGIBOT,payload,2,,kg,approx,manufacturer,AGIBOT A2 Ultra,per_arm,Per arm.,2026-12-03,https://www.agibot.com/products/A2_Ultra
+2026-12-08,2026-12-08,agibot-a2,AGIBOT A2 Ultra,AGIBOT,runtime,90,,min,at_least,manufacturer,AGIBOT A2 Ultra,walking,Lower bound during walking. Standing runtime differs.,2026-12-03,https://www.agibot.com/products/A2_Ultra
+2026-12-08,2026-12-08,agibot-a2,AGIBOT A2 Ultra,AGIBOT,price,,,USD,,undisclosed,AGIBOT A2 Ultra,unspecified,,2026-12-03,https://www.agibot.com/products/A2_Ultra
+2026-12-08,2026-12-08,anymalx,ANYmal X,ANYbotics,height,1015,,mm,,catalogue,ANYmal X,,,2026-12-06,https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf#page=10
+2026-12-08,2026-12-08,anymalx,ANYmal X,ANYbotics,weight,92,,kg,,catalogue,ANYmal X,,,2026-12-06,https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf#page=10
+2026-12-08,2026-12-08,anymalx,ANYmal X,ANYbotics,runtime,180,,min,more_than,manufacturer,ANYmal X (2026),unspecified,The source gives no detailed test conditions.,2026-12-06,https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf#page=10
+2026-12-08,2026-12-08,anymalx,ANYmal X,ANYbotics,protection,IP65,,,,catalogue,ANYmal X,,,2026-12-06,https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf#page=10
+2026-12-08,2026-12-08,anymalx,ANYmal X,ANYbotics,certification,ATEX Zones 1 & 2 · IIB T4 · 2G,,,,catalogue,ANYmal X,,,2026-12-06,https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf#page=10
+2026-12-08,2026-12-08,anymalx,ANYmal X,ANYbotics,speed,< 1.3,,m/s,,catalogue,ANYmal X,,,2026-12-06,https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf#page=10
+2026-12-08,2026-12-08,anymalx,ANYmal X,ANYbotics,price,,,USD,,quote,ANYmal X (2026),variant_price,A current public price for this configuration was not found.,2026-12-06,https://www.anybotics.com/robotics/anymal-x/
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,height,1900,,mm,,catalogue,Electric Atlas,,,2026-11-18,https://bostondynamics.com/products/atlas/
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,weight,90,,kg,,catalogue,Electric Atlas,,,2026-11-18,https://bostondynamics.com/products/atlas/
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,payload,30,,kg,,manufacturer,Electric Atlas,sustained,Sustained holding or carrying.,2026-12-03,https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf#page=2
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,payload_peak,50,,kg,,manufacturer,Electric Atlas,instant,Instantaneous lift.,2026-12-03,https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf#page=2
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,runtime,240,,min,,manufacturer,Electric Atlas,atlas_battery,The manufacturer lists 2 hours when lifting heavy loads.,2026-12-03,https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf#page=2
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,reach,2300,,mm,,catalogue,Electric Atlas,,,2026-11-18,https://bostondynamics.com/products/atlas/
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,dof,56,,,,catalogue,Electric Atlas,,,2026-11-18,https://bostondynamics.com/products/atlas/
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,protection,IP67,,,,catalogue,Electric Atlas,,,2026-11-18,https://bostondynamics.com/products/atlas/
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,operating_temperature,'-20…40,,°C,,catalogue,Electric Atlas,,,2026-11-18,https://bostondynamics.com/products/atlas/
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,range_of_motion,continuous,,,,catalogue,Electric Atlas,,,2026-11-18,https://bostondynamics.com/products/atlas/
+2026-12-08,2026-12-08,atlas,Atlas,Boston Dynamics,price,,,USD,,undisclosed,Electric Atlas,unspecified,,2026-12-03,https://bostondynamics.com/products/atlas/
+2026-12-08,2026-12-08,da-vinci-5,da Vinci 5,Intuitive,arms,4,,,,manufacturer,da Vinci 5,unspecified,The source gives no detailed test conditions.,2026-12-08,https://isrg.intuitive.com/static-files/262a0eb8-f54e-44d6-aeaa-bb55ffeaf03b#page=16
+2026-12-08,2026-12-08,da-vinci-5,da Vinci 5,Intuitive,compute_vs_xi,10000,,×,more_than,manufacturer,da Vinci 5,vendor_relative,Manufacturer’s comparison with da Vinci Xi. No benchmark method is specified.,2026-12-08,https://www.intuitive.com/en-us/products-and-services/da-vinci/5
+2026-12-08,2026-12-08,digit5,Digit 5,Agility Robotics,payload,23,,kg,approx,manufacturer,Digit 5,unspecified,The source gives no detailed test conditions.,2026-12-03,https://www.agilityrobotics.com/solutions/digit-5
+2026-12-08,2026-12-08,digit5,Digit 5,Agility Robotics,reach,2200,,mm,,catalogue,Digit 5,,,2026-11-18,https://www.agilityrobotics.com/solutions/digit-5
+2026-12-08,2026-12-08,digit5,Digit 5,Agility Robotics,run_to_charge_ratio,10:1,,,,catalogue,Digit 5,,,2026-11-18,https://www.agilityrobotics.com/solutions/digit-5
+2026-12-08,2026-12-08,digit5,Digit 5,Agility Robotics,work_per_day,20,,h / 24 h,,catalogue,Digit 5,,,2026-11-18,https://www.agilityrobotics.com/solutions/digit-5
+2026-12-08,2026-12-08,digit5,Digit 5,Agility Robotics,runtime,,,min,,undisclosed,Digit 5,shift_not_runtime,The source describes shift time with charging. Single-charge runtime is unspecified.,2026-12-03,https://www.agilityrobotics.com/solutions/digit-5
+2026-12-08,2026-12-08,digit5,Digit 5,Agility Robotics,price,,,USD,,undisclosed,Digit 5,unspecified,,2026-12-03,https://www.agilityrobotics.com/solutions/digit-5
+2026-12-08,2026-12-08,engineai-pm01,PM01-EDU,EngineAI,height,1400,,mm,,catalogue,PM01-EDU,,,2026-12-03,https://en.engineai.com.cn/open/docs/pm01/01/product-overview?product=pm01
+2026-12-08,2026-12-08,engineai-pm01,PM01-EDU,EngineAI,weight,43,,kg,,catalogue,PM01-EDU,,,2026-12-03,https://en.engineai.com.cn/open/docs/pm01/01/product-overview?product=pm01
+2026-12-08,2026-12-08,engineai-pm01,PM01-EDU,EngineAI,runtime,120,,min,approx,manufacturer,PM01-EDU,standard_battery,Standard battery. The load profile is unspecified.,2026-12-03,https://en.engineai.com.cn/open/docs/pm01/01/product-overview?entry=docs&product=pm01
+2026-12-08,2026-12-08,engineai-pm01,PM01-EDU,EngineAI,dof,24,,,,catalogue,PM01-EDU,,,2026-12-03,https://en.engineai.com.cn/open/docs/pm01/01/product-overview?product=pm01
+2026-12-08,2026-12-08,engineai-pm01,PM01-EDU,EngineAI,payload,,,kg,,undisclosed,PM01-EDU,unspecified,,2026-12-03,https://en.engineai.com.cn/open/docs/pm01/01/product-overview?entry=docs&product=pm01
+2026-12-08,2026-12-08,engineai-pm01,PM01-EDU,EngineAI,price,,,USD,,undisclosed,PM01-EDU,variant_price,A current public price for this configuration was not found.,2026-12-03,https://en.engineai.com.cn/product-purchase.html
+2026-12-08,2026-12-08,engineai-t800,T800 Developer Edition,EngineAI,height,1730,,mm,,catalogue,T800 Developer Edition,,,2026-12-03,https://en.engineai.com.cn/open/docs/t800/t800/robot-specifications-electrical-interfaces
+2026-12-08,2026-12-08,engineai-t800,T800 Developer Edition,EngineAI,weight,84.5,,kg,,catalogue,T800 Developer Edition,,,2026-12-03,https://en.engineai.com.cn/open/docs/t800/t800/robot-specifications-electrical-interfaces
+2026-12-08,2026-12-08,engineai-t800,T800 Developer Edition,EngineAI,runtime,120,,min,,manufacturer,T800 Developer Edition,standard_battery,Standard battery. The load profile is unspecified.,2026-12-03,https://en.engineai.com.cn/open/docs/t800/t800/robot-specifications-electrical-interfaces?entry=docs&product=t800
+2026-12-08,2026-12-08,engineai-t800,T800 Developer Edition,EngineAI,dof,25,,,,catalogue,T800 Developer Edition,,,2026-12-03,https://en.engineai.com.cn/open/docs/t800/t800/robot-specifications-electrical-interfaces
+2026-12-08,2026-12-08,engineai-t800,T800 Developer Edition,EngineAI,payload,,,kg,,undisclosed,T800 Developer Edition,unspecified,,2026-12-03,https://en.engineai.com.cn/open/docs/t800/t800/robot-specifications-electrical-interfaces?entry=docs&product=t800
+2026-12-08,2026-12-08,engineai-t800,T800 Developer Edition,EngineAI,price,,,USD,,undisclosed,T800 Developer Edition,variant_price,A current public price for this configuration was not found.,2026-12-03,https://en.engineai.com.cn/product-purchase.html
+2026-12-08,2026-12-08,fanuc-crx-10ia-l,CRX-10iA/L,FANUC,payload,10,,kg,,catalogue,CRX-10iA/L,,,2026-12-03,https://crx.fanucamerica.com/crx-10ia-l
+2026-12-08,2026-12-08,fanuc-crx-10ia-l,CRX-10iA/L,FANUC,reach,1418,,mm,,catalogue,CRX-10iA/L,,,2026-12-03,https://crx.fanucamerica.com/crx-10ia-l
+2026-12-08,2026-12-08,fanuc-crx-10ia-l,CRX-10iA/L,FANUC,dof,6,,,,catalogue,CRX-10iA/L,,,2026-12-03,https://crx.fanucamerica.com/crx-10ia-l
+2026-12-08,2026-12-08,fanuc-crx-30ia,CRX-30iA,FANUC,payload,30,,kg,,catalogue,CRX-30iA,,,2026-12-01,https://www.fanuc.eu/eu-en/product/robot/crx-30ia
+2026-12-08,2026-12-08,fanuc-crx-30ia,CRX-30iA,FANUC,reach,1756,,mm,,catalogue,CRX-30iA,,,2026-12-01,https://www.fanuc.eu/eu-en/product/robot/crx-30ia
+2026-12-08,2026-12-08,fanuc-crx-30ia,CRX-30iA,FANUC,dof,6,,,,catalogue,CRX-30iA,,,2026-12-01,https://www.fanuc.eu/eu-en/product/robot/crx-30ia
+2026-12-08,2026-12-08,fanuc-crx-30ia,CRX-30iA,FANUC,protection,IP67,,,,catalogue,CRX-30iA,,,2026-12-01,https://www.fanuc.eu/eu-en/product/robot/crx-30ia
+2026-12-08,2026-12-08,fanuc-lr-mate-200id,LR Mate 200iD,FANUC,weight,25,,kg,,catalogue,LR Mate 200iD,,,2026-12-03,https://www.fanucamerica.com/products/robot/lr-mate-200id
+2026-12-08,2026-12-08,fanuc-lr-mate-200id,LR Mate 200iD,FANUC,payload,7,,kg,,catalogue,LR Mate 200iD,,,2026-12-03,https://www.fanucamerica.com/products/robot/lr-mate-200id
+2026-12-08,2026-12-08,fanuc-lr-mate-200id,LR Mate 200iD,FANUC,reach,717,,mm,,catalogue,LR Mate 200iD,,,2026-12-03,https://www.fanucamerica.com/products/robot/lr-mate-200id
+2026-12-08,2026-12-08,fanuc-lr-mate-200id,LR Mate 200iD,FANUC,dof,6,,,,catalogue,LR Mate 200iD,,,2026-12-03,https://www.fanucamerica.com/products/robot/lr-mate-200id
+2026-12-08,2026-12-08,fanuc-lr-mate-200id,LR Mate 200iD,FANUC,protection,IP67,,,,catalogue,LR Mate 200iD,,,2026-12-03,https://www.fanucamerica.com/products/robot/lr-mate-200id
+2026-12-08,2026-12-08,fanuc-m-20id-25,M-20iD/25,FANUC,weight,250,,kg,,catalogue,M-20iD/25,,,2026-12-03,https://www.fanucamerica.com/products/robot/m-20id-25
+2026-12-08,2026-12-08,fanuc-m-20id-25,M-20iD/25,FANUC,payload,25,,kg,,catalogue,M-20iD/25,,,2026-12-03,https://www.fanucamerica.com/products/robot/m-20id-25
+2026-12-08,2026-12-08,fanuc-m-20id-25,M-20iD/25,FANUC,reach,1831,,mm,,catalogue,M-20iD/25,,,2026-12-03,https://www.fanucamerica.com/products/robot/m-20id-25
+2026-12-08,2026-12-08,fanuc-m-20id-25,M-20iD/25,FANUC,dof,6,,,,catalogue,M-20iD/25,,,2026-12-03,https://www.fanucamerica.com/products/robot/m-20id-25
+2026-12-08,2026-12-08,fanuc-m-410ic-185,M-410iC/185,FANUC,payload,185,,kg,,catalogue,M-410iC/185,,,2026-12-03,https://www.fanucamerica.com/products/robot/m-410ic-185
+2026-12-08,2026-12-08,fanuc-m-410ic-185,M-410iC/185,FANUC,reach,3143,,mm,,catalogue,M-410iC/185,,,2026-12-03,https://www.fanucamerica.com/products/robot/m-410ic-185
+2026-12-08,2026-12-08,fanuc-m-410ic-185,M-410iC/185,FANUC,dof,4,,,,catalogue,M-410iC/185,,,2026-12-03,https://www.fanucamerica.com/products/robot/m-410ic-185
+2026-12-08,2026-12-08,figure03,Figure 03,Figure,height,1727,,mm,,catalogue,Figure 03,,,2026-11-18,https://www.figure.ai/figure
+2026-12-08,2026-12-08,figure03,Figure 03,Figure,weight,61,,kg,,catalogue,Figure 03,,,2026-11-18,https://www.figure.ai/figure
+2026-12-08,2026-12-08,figure03,Figure 03,Figure,payload,20,,kg,,manufacturer,Figure 03,unspecified,The source gives no detailed test conditions.,2026-12-03,https://www.figure.ai/figure
+2026-12-08,2026-12-08,figure03,Figure 03,Figure,runtime,300,,min,,manufacturer,Figure 03,figure_battery,2.3 kWh battery. The source does not describe the full duty cycle.,2026-12-03,https://www.figure.ai/news/f-03-battery-development
+2026-12-08,2026-12-08,figure03,Figure 03,Figure,speed,1.2,,m/s,,catalogue,Figure 03,,,2026-11-18,https://www.figure.ai/figure
+2026-12-08,2026-12-08,figure03,Figure 03,Figure,drive,electric,,,,catalogue,Figure 03,,,2026-11-18,https://www.figure.ai/figure
+2026-12-08,2026-12-08,figure03,Figure 03,Figure,price,,,USD,,undisclosed,Figure 03,unspecified,,2026-12-03,https://www.figure.ai/figure
+2026-12-08,2026-12-08,forwardx-flex-300-l,Flex 300-L,ForwardX Robotics,weight,120,,kg,,catalogue,Flex 300-L,,,2026-12-03,https://www.forwardx.com/flex-series/
+2026-12-08,2026-12-08,forwardx-flex-300-l,Flex 300-L,ForwardX Robotics,payload,300,,kg,,catalogue,Flex 300-L,,,2026-12-03,https://www.forwardx.com/flex-series/
+2026-12-08,2026-12-08,fourier-gr-2,GR-2,Fourier,height,1750,,mm,,catalogue,GR-2,,,2026-12-03,https://www.fftai.com/uploads/upload/files/20250515/2fb8d1d0dceb49cb004fdfb6996dfd25.pdf#page=3
+2026-12-08,2026-12-08,fourier-gr-2,GR-2,Fourier,weight,63,,kg,,catalogue,GR-2,,,2026-12-03,https://www.fftai.com/uploads/upload/files/20250515/2fb8d1d0dceb49cb004fdfb6996dfd25.pdf#page=3
+2026-12-08,2026-12-08,fourier-gr-2,GR-2,Fourier,payload,3,,kg,approx,manufacturer,Fourier GR-2,per_hand,Per hand.,2026-12-03,https://www.fftai.com/uploads/upload/files/20250515/2fb8d1d0dceb49cb004fdfb6996dfd25.pdf#page=3
+2026-12-08,2026-12-08,fourier-gr-2,GR-2,Fourier,runtime,120,,min,,manufacturer,Fourier GR-2,average_runtime,Manufacturer-reported average runtime. The duty cycle is unspecified.,2026-12-03,https://www.fftai.com/uploads/upload/files/20250515/2fb8d1d0dceb49cb004fdfb6996dfd25.pdf#page=3
+2026-12-08,2026-12-08,fourier-gr-2,GR-2,Fourier,maximum_dof,53,,,,catalogue,GR-2,,,2026-12-03,https://www.fftai.com/uploads/upload/files/20250515/2fb8d1d0dceb49cb004fdfb6996dfd25.pdf#page=3
+2026-12-08,2026-12-08,fourier-gr-2,GR-2,Fourier,price,,,USD,,undisclosed,Fourier GR-2,unspecified,,2026-12-03,https://www.fftai.com/uploads/upload/files/20250515/2fb8d1d0dceb49cb004fdfb6996dfd25.pdf#page=3
+2026-12-08,2026-12-08,g1,G1,Unitree Robotics,height,1320,,mm,,catalogue,G1 / G1 EDU,,,2026-11-18,https://www.unitree.com/g1/
+2026-12-08,2026-12-08,g1,G1,Unitree Robotics,weight,35,,kg,,catalogue,G1 / G1 EDU,,,2026-11-18,https://www.unitree.com/g1/
+2026-12-08,2026-12-08,g1,G1,Unitree Robotics,payload,2,,kg,approx,manufacturer,Unitree G1,per_arm_pose,Per arm on the standard G1. The value depends on arm extension.,2026-12-03,https://www.unitree.com/g1/
+2026-12-08,2026-12-08,g1,G1,Unitree Robotics,runtime,120,,min,approx,manufacturer,Unitree G1,standard_battery,Standard battery. The load profile is unspecified.,2026-12-03,https://www.unitree.com/g1/
+2026-12-08,2026-12-08,g1,G1,Unitree Robotics,dof,23,,,,catalogue,G1 / G1 EDU,,,2026-11-18,https://www.unitree.com/g1/
+2026-12-08,2026-12-08,g1,G1,Unitree Robotics,battery_capacity,9000,,mAh,,catalogue,G1 / G1 EDU,,,2026-11-18,https://www.unitree.com/g1/
+2026-12-08,2026-12-08,g1,G1,Unitree Robotics,joint_motors,23–43,,,,catalogue,G1 / G1 EDU,,,2026-11-18,https://www.unitree.com/g1/
+2026-12-08,2026-12-08,g1,G1,Unitree Robotics,price,13500,,USD,from,manufacturer,Unitree G1,usd_excl_fees,"USD, excluding shipping and taxes.",2026-12-03,https://www.unitree.com/g1/
+2026-12-08,2026-12-08,hexagon-aeon,AEON,Hexagon Robotics,height,1650,,mm,,catalogue,AEON,,,2026-12-01,https://robotics.hexagon.com/product/
+2026-12-08,2026-12-08,hexagon-aeon,AEON,Hexagon Robotics,weight,60,,kg,,catalogue,AEON,,,2026-12-01,https://robotics.hexagon.com/product/
+2026-12-08,2026-12-08,hexagon-aeon,AEON,Hexagon Robotics,payload,8,,kg,,manufacturer,Hexagon AEON,sustained,Sustained holding or carrying.,2026-12-03,https://robotics.hexagon.com/product/
+2026-12-08,2026-12-08,hexagon-aeon,AEON,Hexagon Robotics,payload_peak,15,,kg,,manufacturer,Hexagon AEON,short_term,Short-term load.,2026-12-03,https://robotics.hexagon.com/product/
+2026-12-08,2026-12-08,hexagon-aeon,AEON,Hexagon Robotics,runtime,300,,min,,manufacturer,Hexagon AEON,single_charge,Reported autonomous operation on one charge.,2026-12-03,https://robotics.hexagon.com/product/
+2026-12-08,2026-12-08,hexagon-aeon,AEON,Hexagon Robotics,speed,2.4,,m/s,,catalogue,AEON,,,2026-12-01,https://robotics.hexagon.com/product/
+2026-12-08,2026-12-08,hexagon-aeon,AEON,Hexagon Robotics,dof,34,,,,catalogue,AEON,,,2026-12-01,https://robotics.hexagon.com/product/
+2026-12-08,2026-12-08,hexagon-aeon,AEON,Hexagon Robotics,price,,,USD,,undisclosed,Hexagon AEON,unspecified,,2026-12-03,https://robotics.hexagon.com/product/
+2026-12-08,2026-12-08,kuka-kr-20-r1810-2,KR 20 R1810-2,KUKA,payload,20,,kg,,catalogue,KR 20 R1810-2,,,2026-12-03,https://www.kuka.com/-/media/kuka-downloads/imported/8350ff3ca11642998dbdc81dcc2ed44c/0000321012_en.pdf
+2026-12-08,2026-12-08,kuka-kr-20-r1810-2,KR 20 R1810-2,KUKA,reach,1813,,mm,,catalogue,KR 20 R1810-2,,,2026-12-03,https://www.kuka.com/-/media/kuka-downloads/imported/8350ff3ca11642998dbdc81dcc2ed44c/0000321012_en.pdf
+2026-12-08,2026-12-08,kuka-kr-20-r1810-2,KR 20 R1810-2,KUKA,dof,6,,,,catalogue,KR 20 R1810-2,,,2026-12-03,https://www.kuka.com/-/media/kuka-downloads/imported/8350ff3ca11642998dbdc81dcc2ed44c/0000321012_en.pdf
+2026-12-08,2026-12-08,kuka-kr-6-r900-2,KR 6 R900-2,KUKA,payload,6,,kg,,catalogue,KR 6 R900-2,,,2026-12-03,https://www.kuka.com/-/media/kuka-downloads/imported/8350ff3ca11642998dbdc81dcc2ed44c/0000290001_en.pdf
+2026-12-08,2026-12-08,kuka-kr-6-r900-2,KR 6 R900-2,KUKA,reach,901,,mm,,catalogue,KR 6 R900-2,,,2026-12-03,https://www.kuka.com/-/media/kuka-downloads/imported/8350ff3ca11642998dbdc81dcc2ed44c/0000290001_en.pdf
+2026-12-08,2026-12-08,kuka-kr-6-r900-2,KR 6 R900-2,KUKA,dof,6,,,,catalogue,KR 6 R900-2,,,2026-12-03,https://www.kuka.com/-/media/kuka-downloads/imported/8350ff3ca11642998dbdc81dcc2ed44c/0000290001_en.pdf
+2026-12-08,2026-12-08,mir1200-pallet-jack,MiR1200 Pallet Jack,Mobile Industrial Robots,height,2120,,mm,,catalogue,MiR1200 Pallet Jack,,,2026-12-01,https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications
+2026-12-08,2026-12-08,mir1200-pallet-jack,MiR1200 Pallet Jack,Mobile Industrial Robots,weight,750,,kg,,catalogue,MiR1200 Pallet Jack,,,2026-12-01,https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications
+2026-12-08,2026-12-08,mir1200-pallet-jack,MiR1200 Pallet Jack,Mobile Industrial Robots,payload,1200,,kg,,catalogue,MiR1200 Pallet Jack,,,2026-12-01,https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications
+2026-12-08,2026-12-08,mir1200-pallet-jack,MiR1200 Pallet Jack,Mobile Industrial Robots,speed,1.5,,m/s,,catalogue,MiR1200 Pallet Jack,,,2026-12-01,https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications
+2026-12-08,2026-12-08,mir250,MiR250,Mobile Industrial Robots,payload,250,,kg,,catalogue,MiR250,,,2026-12-03,https://mobile-industrial-robots.com/products/robots/mir250/
+2026-12-08,2026-12-08,mir250,MiR250,Mobile Industrial Robots,speed,2,,m/s,,catalogue,MiR250,,,2026-12-03,https://mobile-industrial-robots.com/products/robots/mir250/
+2026-12-08,2026-12-08,mir600,MiR600,Mobile Industrial Robots,payload,600,,kg,,catalogue,MiR600,,,2026-12-03,https://mobile-industrial-robots.com/products/robots/mir600/specifications
+2026-12-08,2026-12-08,mir600,MiR600,Mobile Industrial Robots,speed,2,,m/s,,catalogue,MiR600,,,2026-12-03,https://mobile-industrial-robots.com/products/robots/mir600/specifications
+2026-12-08,2026-12-08,omron-ld-250,LD-250,OMRON,payload,250,,kg,,catalogue,LD-250,,,2026-12-03,https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf?v=22
+2026-12-08,2026-12-08,omron-ld-250,LD-250,OMRON,speed,1.2,,m/s,,catalogue,LD-250,,,2026-12-03,https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf?v=22
+2026-12-08,2026-12-08,otto-1500,OTTO 1500,OTTO by Rockwell Automation,payload,1900,,kg,,catalogue,OTTO 1500,,,2026-12-03,https://ottomotors.com/company/newsroom/press-releases/otto-amrs-exceed-one-million-production-hours/
+2026-12-08,2026-12-08,otto-1500,OTTO 1500,OTTO by Rockwell Automation,speed,2,,m/s,,catalogue,OTTO 1500,,,2026-12-03,https://ottomotors.com/company/newsroom/press-releases/otto-amrs-exceed-one-million-production-hours/
+2026-12-08,2026-12-08,pal-tiago-pro,TIAGo Pro,PAL Robotics,dof,23,,,,catalogue,TIAGo Pro,,,2026-12-03,https://tiago-pro-documentation.pal-robotics.com/tiago_pro/tiago_pro.html
+2026-12-08,2026-12-08,pal-tiago-pro,TIAGo Pro,PAL Robotics,per_arm_payload,3,,kg,,catalogue,TIAGo Pro,,,2026-12-03,https://tiago-pro-documentation.pal-robotics.com/tiago_pro/tiago_pro.html
+2026-12-08,2026-12-08,pal-tiago-pro,TIAGo Pro,PAL Robotics,per_arm_dof,7,,,,catalogue,TIAGo Pro,,,2026-12-03,https://tiago-pro-documentation.pal-robotics.com/tiago_pro/tiago_pro.html
+2026-12-08,2026-12-08,promobot-m13,Promobot M13,Promobot,payload,13,,kg,,catalogue,Promobot M13,,,2026-12-03,https://promobot-m.ru/docs/m13-technical-specifications/
+2026-12-08,2026-12-08,promobot-m13,Promobot M13,Promobot,reach,1300,,mm,,catalogue,Promobot M13,,,2026-12-03,https://promobot-m.ru/docs/m13-technical-specifications/
+2026-12-08,2026-12-08,promobot-m13,Promobot M13,Promobot,dof,6,,,,catalogue,Promobot M13,,,2026-12-03,https://promobot-m.ru/docs/m13-technical-specifications/
+2026-12-08,2026-12-08,promobot-m13,Promobot M13,Promobot,repeatability,±0.05,,mm,,catalogue,Promobot M13,,,2026-12-03,https://promobot-m.ru/docs/m13-technical-specifications/
+2026-12-08,2026-12-08,roboshuttle-hyper,RoboShuttle Hyper,Geek+,payload,30,,kg,up_to,manufacturer,RoboShuttle Hyper,unspecified,The source gives no detailed test conditions.,2026-12-08,https://www.geekplus.com/solutions/tote-to-person/rs-hyper
+2026-12-08,2026-12-08,roboshuttle-hyper,RoboShuttle Hyper,Geek+,speed,4,,m/s,up_to,manufacturer,RoboShuttle Hyper,unladen,Unloaded.,2026-12-08,https://www.geekplus.com/solutions/tote-to-person/rs-hyper
+2026-12-08,2026-12-08,roboshuttle-hyper,RoboShuttle Hyper,Geek+,loaded_speed,3.5,,m/s,up_to,manufacturer,RoboShuttle Hyper,unspecified,The source gives no detailed test conditions.,2026-12-08,https://www.geekplus.com/solutions/tote-to-person/rs-hyper
+2026-12-08,2026-12-08,roboshuttle-hyper,RoboShuttle Hyper,Geek+,rack_height,15,,m,up_to,manufacturer,RoboShuttle Hyper,unspecified,The source gives no detailed test conditions.,2026-12-08,https://www.geekplus.com/solutions/tote-to-person/rs-hyper
+2026-12-08,2026-12-08,ronavi-h1500,Ronavi H1500,Ronavi Robotics,weight,250,,kg,,catalogue,Ronavi H1500,,,2026-12-03,https://ronavi-robotics.ru/catalogue/h1500
+2026-12-08,2026-12-08,ronavi-h1500,Ronavi H1500,Ronavi Robotics,payload,1500,,kg,,catalogue,Ronavi H1500,,,2026-12-03,https://ronavi-robotics.ru/catalogue/h1500
+2026-12-08,2026-12-08,ronavi-h1500,Ronavi H1500,Ronavi Robotics,speed,1.5,,m/s,,catalogue,Ronavi H1500,,,2026-12-03,https://ronavi-robotics.ru/catalogue/h1500
+2026-12-08,2026-12-08,rusrobot-rr-20-2000,RR 20-2000,RusRobot,weight,330,,kg,,catalogue,RR 20-2000,,,2026-12-03,https://rusrobot.ru/catalog/promyshlennyy-universalnyy-robot-manipulyator-rusrobot-rr-20-2000/
+2026-12-08,2026-12-08,rusrobot-rr-20-2000,RR 20-2000,RusRobot,payload,20,,kg,,catalogue,RR 20-2000,,,2026-12-03,https://rusrobot.ru/catalog/promyshlennyy-universalnyy-robot-manipulyator-rusrobot-rr-20-2000/
+2026-12-08,2026-12-08,rusrobot-rr-20-2000,RR 20-2000,RusRobot,reach,2000,,mm,,catalogue,RR 20-2000,,,2026-12-03,https://rusrobot.ru/catalog/promyshlennyy-universalnyy-robot-manipulyator-rusrobot-rr-20-2000/
+2026-12-08,2026-12-08,rusrobot-rr-20-2000,RR 20-2000,RusRobot,dof,6,,,,catalogue,RR 20-2000,,,2026-12-03,https://rusrobot.ru/catalog/promyshlennyy-universalnyy-robot-manipulyator-rusrobot-rr-20-2000/
+2026-12-08,2026-12-08,skypod-next,Next Generation Skypod,Exotec,payload,30,,kg,up_to,manufacturer,Next Generation Skypod,unspecified,The source gives no detailed test conditions.,2026-12-08,https://www.exotec.com/en-gb/warehouse-automation-in-one-system/
+2026-12-08,2026-12-08,skypod-next,Next Generation Skypod,Exotec,speed,4,,m/s,up_to,manufacturer,Next Generation Skypod,unspecified,The source gives no detailed test conditions.,2026-12-08,https://www.exotec.com/en-gb/warehouse-automation-in-one-system/
+2026-12-08,2026-12-08,skypod-next,Next Generation Skypod,Exotec,rack_height,14,,m,up_to,manufacturer,Next Generation Skypod,unspecified,The source gives no detailed test conditions.,2026-12-08,https://www.exotec.com/en-gb/warehouse-automation-in-one-system/
+2026-12-08,2026-12-08,spot,Spot,Boston Dynamics,height,610,,mm,,catalogue,Spot,,,2026-11-18,https://bostondynamics.com/products/spot/
+2026-12-08,2026-12-08,spot,Spot,Boston Dynamics,weight,33.8,,kg,,catalogue,Spot,,,2026-11-18,https://bostondynamics.com/products/spot/
+2026-12-08,2026-12-08,spot,Spot,Boston Dynamics,payload,20.43,,kg,,catalogue,Spot,,,2026-11-18,https://bostondynamics.com/products/spot/
+2026-12-08,2026-12-08,spot,Spot,Boston Dynamics,runtime,90,,min,,catalogue,Spot,,,2026-11-18,https://bostondynamics.com/products/spot/
+2026-12-08,2026-12-08,spot,Spot,Boston Dynamics,speed,1.6,,m/s,,catalogue,Spot,,,2026-11-18,https://bostondynamics.com/products/spot/
+2026-12-08,2026-12-08,spot,Spot,Boston Dynamics,protection,IP54,,,,catalogue,Spot,,,2026-11-18,https://bostondynamics.com/products/spot/
+2026-12-08,2026-12-08,spot,Spot,Boston Dynamics,dimensions,1100 × 500 × 610,,mm,,catalogue,Spot,,,2026-11-18,https://bostondynamics.com/products/spot/
+2026-12-08,2026-12-08,stretch-gen2,Stretch Gen 2,Boston Dynamics,unloading_rate,1000,,cases/h,up_to,manufacturer,Stretch Gen 2,peak_unloading,Peak rate. Actual throughput depends on case weight and stacking.,2026-12-08,https://bostondynamics.com/news/boston-dynamics-launches-next-generation-stretch-robot/
+2026-12-08,2026-12-08,stretch-gen2,Stretch Gen 2,Boston Dynamics,charge_to_90,75,,min,approx,manufacturer,Stretch Gen 2,fast_charger,With a fast charger.,2026-12-08,https://bostondynamics.com/news/boston-dynamics-launches-next-generation-stretch-robot/
+2026-12-08,2026-12-08,stretch4,Stretch 4,Hello Robot,height,1600,,mm,,catalogue,Stretch 4,,,2026-11-18,https://hello-robot.com/stretch-4/
+2026-12-08,2026-12-08,stretch4,Stretch 4,Hello Robot,weight,46,,kg,,catalogue,Stretch 4,,,2026-11-18,https://hello-robot.com/stretch-4/
+2026-12-08,2026-12-08,stretch4,Stretch 4,Hello Robot,payload,2.5,,kg,,catalogue,Stretch 4,,,2026-11-18,https://hello-robot.com/stretch-4/
+2026-12-08,2026-12-08,stretch4,Stretch 4,Hello Robot,payload_peak,4,,kg,,catalogue,Stretch 4,,,2026-11-18,https://hello-robot.com/stretch-4/
+2026-12-08,2026-12-08,stretch4,Stretch 4,Hello Robot,runtime,480,,min,,catalogue,Stretch 4,,,2026-11-18,https://hello-robot.com/stretch-4/
+2026-12-08,2026-12-08,stretch4,Stretch 4,Hello Robot,reach,610,,mm,,catalogue,Stretch 4,,,2026-11-18,https://hello-robot.com/stretch-4/
+2026-12-08,2026-12-08,stretch4,Stretch 4,Hello Robot,footprint_diameter,450,,mm,,catalogue,Stretch 4,,,2026-11-18,https://hello-robot.com/stretch-4/
+2026-12-08,2026-12-08,ubtech-walker-s2,Walker S2,UBTECH Robotics,dof,52,,,,catalogue,Walker S2,,,2026-12-03,https://owebsite-cdn.ubtrobot.com/resources/file/2025/09/16/720367161532485.pdf#page=10
+2026-12-08,2026-12-08,ubtech-walker-s2,Walker S2,UBTECH Robotics,two_arm_payload,15,,kg,,catalogue,Walker S2,,,2026-12-03,https://owebsite-cdn.ubtrobot.com/resources/file/2025/09/16/720367161532485.pdf#page=10
+2026-12-08,2026-12-08,ubtech-walker-s2,Walker S2,UBTECH Robotics,battery_swap_time,3,,min,,catalogue,Walker S2,,,2026-12-03,https://owebsite-cdn.ubtrobot.com/resources/file/2025/09/16/720367161532485.pdf#page=10
+2026-12-08,2026-12-08,ubtech-walker-s2,Walker S2,UBTECH Robotics,runtime,,,min,,undisclosed,Walker S2,swap_not_runtime,The source gives battery-swap time. Single-charge runtime is unspecified.,2026-12-03,https://www.ubtrobot.com/en/humanoid/products/walker-s2
+2026-12-08,2026-12-08,ubtech-walker-s2,Walker S2,UBTECH Robotics,payload,15,,kg,,manufacturer,Walker S2,lift_height,Lifting within a workspace up to 1.8 m high.,2026-12-03,https://www.ubtrobot.com/en/humanoid/products/walker-s2
+2026-12-08,2026-12-08,ubtech-walker-s2,Walker S2,UBTECH Robotics,price,,,USD,,undisclosed,Walker S2,unspecified,,2026-12-03,https://www.ubtrobot.com/en/humanoid/products/walker-s2
+2026-12-08,2026-12-08,unitree-go2-edu,Go2 EDU,Unitree Robotics,height,400,,mm,,catalogue,Go2 EDU,,,2026-12-03,https://www.unitree.com/go2/
+2026-12-08,2026-12-08,unitree-go2-edu,Go2 EDU,Unitree Robotics,weight,15,,kg,,catalogue,Go2 EDU,,,2026-12-03,https://www.unitree.com/go2/
+2026-12-08,2026-12-08,ur20,UR20-1750,Universal Robots,weight,64,,kg,,catalogue,UR20-1750,,,2026-11-18,https://www.universal-robots.com/products/ur20-1750/
+2026-12-08,2026-12-08,ur20,UR20-1750,Universal Robots,payload,20,,kg,,catalogue,UR20-1750,,,2026-11-18,https://www.universal-robots.com/products/ur20-1750/
+2026-12-08,2026-12-08,ur20,UR20-1750,Universal Robots,payload_peak,25,,kg,,catalogue,UR20-1750,,,2026-11-18,https://www.universal-robots.com/products/ur20-1750/
+2026-12-08,2026-12-08,ur20,UR20-1750,Universal Robots,speed,5,,m/s,,catalogue,UR20-1750,,,2026-11-18,https://www.universal-robots.com/products/ur20-1750/
+2026-12-08,2026-12-08,ur20,UR20-1750,Universal Robots,reach,1750,,mm,,catalogue,UR20-1750,,,2026-11-18,https://www.universal-robots.com/products/ur20-1750/
+2026-12-08,2026-12-08,ur20,UR20-1750,Universal Robots,dof,6,,,,catalogue,UR20-1750,,,2026-11-18,https://www.universal-robots.com/products/ur20-1750/
+2026-12-08,2026-12-08,ur20,UR20-1750,Universal Robots,protection,IP65 · ISO Class 4 cleanroom,,,,catalogue,UR20-1750,,,2026-11-18,https://www.universal-robots.com/products/ur20-1750/
+2026-12-08,2026-12-08,ur20,UR20-1750,Universal Robots,repeatability,±0.01,,mm,,catalogue,UR20-1750,,,2026-11-18,https://www.universal-robots.com/products/ur20-1750/
+2026-12-08,2026-12-08,ur20,UR20-1750,Universal Robots,footprint_diameter,245,,mm,,catalogue,UR20-1750,,,2026-11-18,https://www.universal-robots.com/products/ur20-1750/
+2026-12-08,2026-12-08,yandex-rover-4,Yandex Rover 4.0,Yandex,range_per_charge,70,,km,up_to,manufacturer,Yandex Rover 4.0,unspecified,The source gives no detailed test conditions.,2026-12-08,https://www.yandex.ru/company/news/23-10-2025-02
+2026-12-08,2026-12-08,yandex-rover-4,Yandex Rover 4.0,Yandex,orders_per_trip,2,,,up_to,manufacturer,Yandex Rover 4.0,unspecified,The source gives no detailed test conditions.,2026-12-08,https://www.yandex.ru/company/news/23-10-2025-02
+2026-12-08,2026-12-08,yaskawa-gp12,GP12,Yaskawa Motoman,payload,12,,kg,,catalogue,GP12,,,2026-12-03,https://www.motoman.com/en-us/products/robots/industrial/assembly-handling/gp-series/gp12
+2026-12-08,2026-12-08,yaskawa-gp12,GP12,Yaskawa Motoman,reach,1440,,mm,,catalogue,GP12,,,2026-12-03,https://www.motoman.com/en-us/products/robots/industrial/assembly-handling/gp-series/gp12
+2026-12-08,2026-12-08,yaskawa-gp12,GP12,Yaskawa Motoman,dof,6,,,,catalogue,GP12,,,2026-12-03,https://www.motoman.com/en-us/products/robots/industrial/assembly-handling/gp-series/gp12
+2026-12-08,2026-12-08,zipline-platform-2,Zipline Platform 2,Zipline,payload,3.63,,kg,up_to,manufacturer,Zipline Platform 2,unspecified,The source gives no detailed test conditions.,2026-12-08,https://go.zipline.com/about/zipline-fact-sheet
+2026-12-08,2026-12-08,zipline-platform-2,Zipline Platform 2,Zipline,service_radius,16.09,,km,approx,manufacturer,Zipline Platform 2,single_dock,Round trip from one dock.,2026-12-08,https://go.zipline.com/about/zipline-fact-sheet
