@@ -1,0 +1,40 @@
+name: Correct a robot specification
+description: Propose a sourced correction for a specific model and configuration.
+title: "[Specification] "
+body:
+  - type: markdown
+    attributes:
+      value: "Please cite the original source for the specific model. Reports in English or Russian are welcome."
+  - type: input
+    id: model
+    attributes:
+      label: Robot model or catalog URL
+      description: Provide the model name, slug or link to its Micronix card.
+    validations:
+      required: true
+  - type: input
+    id: configuration
+    attributes:
+      label: Configuration and conditions
+      description: Include the hardware variant and the relevant test or offer conditions.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Current and proposed value
+      description: Provide the dataset release, metric, values and unit.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source URL
+      description: Link the manufacturer document, specification or original test.
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: Source location
+      description: Include the page, section or timestamp where the value appears.
